@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0877-stone-game) |
@@ -302,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
