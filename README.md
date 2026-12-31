@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0001-two-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0486-predict-the-winner](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0001-two-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
