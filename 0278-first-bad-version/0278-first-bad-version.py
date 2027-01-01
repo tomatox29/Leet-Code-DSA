@@ -3,15 +3,16 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        left = 1
-        right = n 
-        mid = (left + (right - left))//2
-        while left<right:
+        left = 0
+        right = n-1
+        ans=n
+        while left<=right:
             mid = left+(right-left)//2
             if isBadVersion(mid):
-                right = mid 
+                ans = mid 
+                right = mid -1 
             else:
                 left=mid+1
-        return left 
+        return ans  
        
         
