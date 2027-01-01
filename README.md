@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0875-koko-eating-bananas) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/tomatox29/Leet-Code-DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -317,4 +318,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
