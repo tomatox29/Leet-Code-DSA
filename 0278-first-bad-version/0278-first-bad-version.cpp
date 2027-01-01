@@ -4,7 +4,6 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        if(n == 0 || (n == 1 && isBadVersion(n))) return n;
         int left = 1;
         int right = n;
         while (left<right){
