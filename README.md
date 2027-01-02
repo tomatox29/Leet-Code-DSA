@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/tomatox29/Leet-Code-DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/tomatox29/Leet-Code-DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tomatox29/Leet-Code-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tomatox29/Leet-Code-DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tomatox29/Leet-Code-DSA/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tomatox29/Leet-Code-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/tomatox29/Leet-Code-DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
